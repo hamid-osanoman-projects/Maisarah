@@ -1,0 +1,74 @@
+{
+  "Index": {
+    "title": "Maisarah Auditing & Financial Consultancy",
+    "description": "Leading Auditing and Financial Consultancy in Oman",
+    "heroTitle": "Precision in Auditing, Vision in Consultancy",
+    "heroSubtitle": "Empowering Omani businesses with world-class financial advisory and tax compliance solutions tailored for the Sultanate's vision.",
+    "ctaPortal": "Client Portal",
+    "ctaServices": "Explore Services",
+    "statLicensed": "Licensed by",
+    "statTax": "Tax Authority",
+    "statLocation": "Location",
+    "statMuscat": "Muscat, Oman",
+    "statCompliance": "Compliance",
+    "statStandards": "IFRS & ISA",
+    "statInvoicing": "E-Invoicing",
+    "statReady": "2026 Ready"
+  },
+  "Navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "news": "News",
+    "contact": "Contact",
+    "portal": "Portal Login",
+    "verify": "Verify Cert"
+  },
+  "Calculator": {
+    "title": "Oman VAT Calculator",
+    "label": "Enter Amount (OMR)",
+    "vat": "VAT Amount (5%)",
+    "total": "Total Amount",
+    "reset": "Reset",
+    "download": "Download PDF Quote"
+  },
+  "Portal": {
+    "welcome": "Welcome back",
+    "login": "Login to Portal",
+    "secure": "Secure Client Environment",
+    "email": "Email Address",
+    "password": "Password",
+    "signIn": "Sign In",
+    "forgot": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "contactAdmin": "Contact Admin"
+  },
+  "Dashboard": {
+    "secureClientEnvironment": "Secure Client Environment",
+    "greeting": "Welcome back,",
+    "activeProject": "Active Project",
+    "workProgress": "Work Progress",
+    "documents": "Latest Reports & Files",
+    "uploadInvoices": "Upload Documents",
+    "support": "Request Support",
+    "pendingInvoice": "Pending Invoice",
+    "payNow": "Pay Now",
+    "securePayment": "Secure Payments via Thawani Pay",
+    "noDocs": "No documents uploaded yet.",
+    "allSettled": "All Payments Settled"
+  },
+  "Verify": {
+    "title": "Verify Certificate",
+    "subtitle": "Document Integrity System",
+    "description": "Enter the Verification ID found at the bottom of your official Maisarah document to confirm its authenticity.",
+    "placeholder": "Ex: MAI-77B2-9901",
+    "button": "Search Registry",
+    "verified": "Verified Authentic",
+    "registryEntry": "Registry Entry #",
+    "issuedTo": "Issued To",
+    "docType": "Document Type",
+    "issueDate": "Issue Date",
+    "integrityHash": "Integrity Hash",
+    "failed": "Authentication Failed"
+  }
+}
