@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import Link from 'next/link';
 import { LayoutDashboard, FileText, Users, Settings, LogOut, ChevronRight } from 'lucide-react';
 import { Cairo, Amiri } from 'next/font/google';
+import Image from 'next/image';
 import LogoutButton from "@/components/admin/LogoutButton";
 import "@/app/globals.css";
 import { usePathname, useRouter } from 'next/navigation';
@@ -95,8 +96,13 @@ export default function AdminLayout({
                     {/* Sidebar */}
                     <aside className="w-64 bg-primary text-white flex flex-col fixed h-full z-20">
                         <div className="p-6 flex items-center gap-3 border-b border-white/10">
-                            <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center font-bold text-primary text-xl">M</div>
-                            <span className="font-amiri text-2xl font-bold tracking-tight">Maisarah</span>
+                            <Image 
+                                src="/Maisarah_Bw.jpg" 
+                                alt="Maisarah Logo" 
+                                width={180} 
+                                height={60} 
+                                className="h-12 w-auto object-contain rounded-md" 
+                            />
                         </div>
 
                         <nav className="flex-1 p-4 mt-4 space-y-2">
